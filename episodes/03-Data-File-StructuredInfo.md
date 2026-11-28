@@ -24,7 +24,7 @@ exercises: 35
 
 ## Introduction: the same information, different representations
 
-Imagine collecting research activities in a spreadsheet, then asking an AI coding agent to display them on a website. Before asking the agent to write code, you need to know **where the data is**, **how it is organised**, and **what each value means**.
+Imagine collecting research activities in a spreadsheet, then asking an AI coding agent to display them on a website. Before asking the agent to write code, you need to know **where the data is**, **how it is organized**, and **what each value means**.
 
 We will use the same small dataset throughout this episode:
 
@@ -44,7 +44,7 @@ An AI agent may guess a file path, treat an identifier as a number, misread a co
 
 ## 1. Files, directories, and paths
 
-A **file** stores information. A **directory** (folder) organises files. A **path** tells software where to find a file.
+A **file** stores information. A **directory** (folder) organizes files. A **path** tells software where to find a file.
 
 ```text
 research-tracker/
@@ -116,7 +116,7 @@ Choose a suitable type for each item and explain any ambiguity:
 1. String, to preserve leading zeros.
 2. Integer.
 3. Boolean if yes/no is sufficient; otherwise account for unknown status.
-4. Standardised date string or a date type in systems that support it. JSON has no native date type.
+4. Standardized date string or a date type in systems that support it. JSON has no native date type.
 5. Missing/null, not zero.
 
 ::::::::::::::::::::::::::::::::::::::::
@@ -125,7 +125,7 @@ Choose a suitable type for each item and explain any ambiguity:
 
 ## 3. Tables, records, and fields
 
-A **table** organises information in rows and columns. A **record** is an item or observation (often a row). A **field** is a named attribute (often a column).
+A **table** organizes information in rows and columns. A **record** is an item or observation (often a row). A **field** is a named attribute (often a column).
 
 The first record in our example has `id = 101`, `activity = Literature review`, `hours = 2.5`, and `completed = true`.
 
@@ -171,7 +171,7 @@ CSV values can contain commas when properly quoted:
 
 ```csv
 id,activity,hours,completed
-104,"Read, annotate, and summarise",1.5,false
+104,"Read, annotate, and summarize",1.5,false
 ```
 
 A naive operation that splits each line at every comma would incorrectly divide that activity into multiple fields. Use a proper CSV parser.
@@ -279,7 +279,7 @@ Read the CSV and write JSON, excluding completed records. Clarify how the CSV re
 
 ## 7. Converting between formats: preserve meaning
 
-Renaming `.csv` to `.json` is not conversion. A conversion must **parse** the source, interpret fields, and **serialise** the result into the target format.
+Renaming `.csv` to `.json` is not conversion. A conversion must **parse** the source, interpret fields, and **serialize** the result into the target format.
 
 ```text
 START
@@ -436,7 +436,7 @@ Before asking an AI coding agent to work with files, answer: **Where are the fil
 
 :::::::::::::::::::::::::::::::::::::::: keypoints
 
-- Files are organised into directories and identified using paths.
+- Files are organized into directories and identified using paths.
 - Extensions suggest formats but do not validate contents.
 - Tables contain records and fields; values have types that affect meaning.
 - CSV and TSV represent tabular text; JSON supports nested typed values; YAML commonly describes configuration.

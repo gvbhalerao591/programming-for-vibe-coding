@@ -34,7 +34,7 @@ You do not need to learn Git for this workshop.
 
 The data are synthetic research activities. The supplied
 [CSV](../episodes/data/activities.csv) and [JSON](../episodes/data/activities.json)
-contain the same three records as Topic 3. Practise with these rather than
+contain the same three records as Topic 3. Practice with these rather than
 personal or confidential records.
 
 ## Start the local examples
