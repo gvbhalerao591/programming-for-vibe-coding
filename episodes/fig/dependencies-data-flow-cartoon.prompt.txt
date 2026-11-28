@@ -1,0 +1,47 @@
+Generation method: built-in image_gen tool.
+
+Use case: illustration-story.
+Asset type: a clear, memorable educational cartoon for a beginner programming course, Section 7: Dependencies and Data Flow.
+
+Create an original landscape cartoon in the same warm style as friendly task-manager teaching cartoons: cream background, thick rounded black outlines, orange/yellow accents, expressive small robot workers, large crisp text, uncluttered panels and simple arrows. The cartoon must accurately show that jobs need the right information in the right order. Use three substantial panels, left to right, to keep the five jobs readable.
+
+Top title, exact: "THE TASK RELAY"
+Short context line: "Start: Buy snacks is already in the list."
+
+PANEL 1 — heading "1. READ + CHECK"
+Show a robot labelled "CALLER" reading a task-description card that says "Read paper".
+It supplies that description to a small helper robot or checking station labelled "validateTask".
+A small arrow FROM THE CALLER TO THE CHECKER is labelled "Read paper".
+A separate RETURN arrow FROM THE CHECKER BACK TO THE CALLER is labelled "true".
+The caller STILL HAS the original description card "Read paper" after receiving the true answer; make this visually explicit.
+A small readable note in this panel says "Keep the description."
+Important: the checker returns only the validity answer, not a modified description and not a saved task. Do not draw true travelling straight to the saving stage.
+
+PANEL 2 — heading "2. UPDATE + SAVE"
+The caller uses the ORIGINAL "Read paper" description to update the task list. A large list card labelled "tasks" shows exactly:
+an EMPTY checkbox and "Buy snacks"
+an EMPTY checkbox and "Read paper"
+A label below it reads "task_count = 2".
+The updated TWO-TASK LIST is then passed into a storage drawer at a workstation labelled "SAVE".
+Show a simple clear arrow FROM THE UPDATED LIST INTO SAVE.
+The list, not the word true, is the information being saved. The two task descriptions remain distinct. No task is completed or deleted.
+
+PANEL 3 — heading "3. DISPLAY"
+After the save stage, a friendly robot presents a browser screen under the label "displayTasks(tasks)".
+The screen reads "Saved!" and shows exactly these two rows in order:
+an EMPTY checkbox and "Buy snacks"
+an EMPTY checkbox and "Read paper" with a priority warning triangle.
+Read paper has High priority; Buy snacks has Normal priority. The warning is not a completion tick.
+A learner with brown hair in a bun, glasses, and an orange sweater watches, looking pleased.
+A short speech bubble from the robot says "Right parcel. Right place."
+The success screen comes AFTER saving. It must not imply that saving itself redraws the browser.
+
+Use two clean thick forward arrows BETWEEN the three panels to indicate the chosen workflow order. Preserve the direction of the two separate call/return arrows INSIDE panel 1, as specified. The original task-description text remains available to the caller; it is not transformed into true. Do not make every arrow carry the same information: descriptions go to checking/adding, the Boolean answer goes back to the caller, and the updated list goes to saving/displaying.
+
+Bottom caption, exact:
+"The right information, at the right job, in the right order."
+Smaller second line:
+"A true answer is not a task list."
+
+Constraints: spell all supplied text accurately, including validateTask, displayTasks(tasks), task_count, and the task names. Use very legible black lettering. Do not add unrelated variable names or code. Exactly two tasks after update, both incomplete; one task before update. One valid submission is being illustrated, not two calls or multiple alternative workflows. No incorrect loop or double-headed arrows. No logos or watermarks. Prioritise clarity and correct information routing over decorative detail.
+

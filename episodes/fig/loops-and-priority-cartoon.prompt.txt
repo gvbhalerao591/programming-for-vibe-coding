@@ -1,0 +1,47 @@
+Generation method: built-in image_gen tool.
+
+Use case: illustration-story.
+Asset type: a humorous three-panel classroom cartoon reinforcing a revised beginner lesson about for-each loops in a daily task manager.
+
+Create an original, polished landscape cartoon in the same visual family as friendly task-manager teaching memes: cream background, thick rounded black outlines, warm orange/yellow accents, expressive small friendly robot, big highly legible lettering, uncluttered panels. Three equal panels read LEFT TO RIGHT, showing successive moments of the SAME loop, not alternative branches.
+
+Top headline, exact: "SAME INSTRUCTIONS. NEXT TASK."
+Directly beneath the headline, a short shared instruction band reads exactly:
+"FOR EACH task IN tasks"
+"Check priority, then display the task."
+
+The underlying list contains exactly two tasks, in this order:
+Buy snacks, priority Normal.
+Read paper, priority High.
+The loop displays tasks only. It never adds, deletes, or completes a task.
+
+PANEL ONE:
+Label "PASS 1".
+A friendly robot works at a laptop. A large current-item card reads "Current task: Buy snacks" and "Priority: Normal".
+The robot says "Same instructions..."
+The laptop's displayed list contains only one row: an UNCHECKED square checkbox followed by "Buy snacks". No warning on this row. The first item has now been displayed.
+
+PANEL TWO:
+Label "PASS 2".
+The SAME robot at the SAME laptop. The current-item card now reads "Current task: Read paper" and "Priority: High".
+The robot says "...next task."
+The laptop's displayed list now has exactly TWO rows, accumulated in order:
+An UNCHECKED square checkbox and "Buy snacks".
+An UNCHECKED square checkbox and "Read paper", with a clear warning triangle beside this second row.
+The warning is a priority indicator, NOT a completion check.
+
+PANEL THREE:
+Label "LOOP FINISHED".
+The robot relaxes beside the laptop, which still displays exactly the same TWO UNCHECKED tasks in the same order, with a warning only on Read paper.
+A clearly readable label shows "task_count = 2".
+An adult learner with brown hair in a bun, glasses, and an orange sweater looks at the output and says exactly: "Great. They still need doing."
+The expression is amused and gently exasperated. The joke is that displaying the tasks has not done the chores.
+No more items means no more passes through this loop.
+
+Bottom caption, exact:
+"Repeat the same actions for each task. Stop after the last one."
+Smaller but still legible second caption:
+"No tasks? No passes."
+
+Accuracy constraints: all task checkboxes remain EMPTY throughout. Never draw completed tasks or green completion ticks. The list itself is unchanged by displaying it. Do not depict 3 passes, extra tasks, or an infinite loop. Each pass displays ONE new row and checks THAT task's priority, using the same instructions. Preserve exact spelling and task names. Use simple uncluttered laptops with large screens. No brands, logos, watermarks, decorative code, or other text. Do not make this a dense flowchart; make it a memorable illustrated comic.
+

@@ -1,0 +1,47 @@
+Generation method: built-in image_gen tool.
+
+Use case: illustration-story.
+Asset type: a friendly, memorable educational cartoon for Section 6, Functions: Naming Smaller Jobs, in a beginner programming course.
+Create an original landscape cartoon matching a warm programming-lesson visual style: cream background, thick rounded black outlines, orange/yellow accents, expressive friendly robot workers, big crisp legible lettering, plenty of whitespace. It must accurately show function reuse, arguments, a parameter, and returned answers without implying that validation saves a task.
+
+Main heading, exact: "THE REUSABLE TASK-CHECKING MACHINE"
+
+Three clear illustrated regions read left to right, with ONE reusable machine in the centre. Show TWO SUCCESSIVE CALLS to this same function, NOT two inputs in a single call and NOT two function definitions.
+
+LEFT:
+Heading "ARGUMENTS".
+Two large input cards, clearly numbered:
+"CALL 1" above a card containing exactly: "Buy snacks"
+"CALL 2" above a card showing quotation marks enclosing three blank spaces, with the explanatory text "three spaces" UNDER the quotation marks, outside the quoted value.
+These are the actual values supplied by two separate calls.
+Two simple separately numbered arrows, 1 and 2, lead from their cards towards the SAME machine's input. The two call numbers must stay clearly associated with their values.
+
+CENTRE:
+A single humorous friendly robot-operated checking machine, prominently named exactly "validateTask(description)".
+A label at its input slot reads "PARAMETER: description".
+A recipe sign on the machine reads:
+"DEFINE ONCE"
+"Check the description."
+The robot's speech bubble says "Same job. Different inputs."
+The machine's job is to check whether a meaningful description is present. It returns true for a valid description and false for an empty or whitespace-only description. No task list, saving device, or completed-task checkbox is involved.
+
+RIGHT:
+Heading "RETURN TO CALLER".
+Two big numbered answer cards associated with the same calls:
+"CALL 1: true"
+"Valid description"
+and
+"CALL 2: false"
+"Invalid description"
+Render "Invalid description" on two lines. The capital I in Invalid must have a complete vertical stem and clear top and bottom horizontal bars. Spell the word I-n-v-a-l-i-d, with no missing, clipped, or ambiguous letters.
+A friendly robot representing the calling program receives the answer cards. These are conceptual return-value cards, NOT messages on the task app's user interface.
+Use readable labelled arrows from the machine to these answers; make the call numbers unmistakable. Green/orange accents are fine, but meaning must also be conveyed in the words. Do not suggest a display or SAVE action is performed by this checker.
+
+Bottom caption, exact:
+"Define the job once. Call it when you need it."
+Second smaller but still clearly legible caption:
+"This checker returns an answer. It does not save tasks."
+In this caption, spell save s-a-v-e, with a clearly formed lowercase a that cannot be mistaken for c. Keep tasks plural. Use clean, well-spaced lettering so the complete sentence reads exactly as specified.
+
+Constraints: preserve exact names and capitalisation of validateTask and description. Rendering the quotes around input strings is important. No extra task descriptions, no confusing YES/NO gates, no claim that a true IF condition always returns true. One machine, same reusable instructions, two separate calls and their corresponding returned answers. No disk or database, no task added, no checked task, no public-facing true/false screen, no logos, no watermark. Prioritise clear teaching relationships and readable text over decorative details.
+

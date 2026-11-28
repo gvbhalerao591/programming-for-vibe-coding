@@ -1,0 +1,70 @@
+Generation method: built-in image_gen tool.
+
+Use case: scientific-educational.
+Asset type: one standalone illustrated recap poster at the end of a beginner programming lesson.
+Create a large, crisp PORTRAIT poster, approximately 2:3 aspect ratio, with exceptionally readable type and generous vertical spacing. This is an overview learners can keep and zoom into, not a dense flowchart. Match a friendly classroom cartoon style: warm cream background, bold rounded black outlines, orange/yellow headings, a few small expressive robot helpers and an adult learner with brown hair in a bun, glasses, orange sweater. Keep art secondary to legible labels and accurate connections.
+
+Title, exact: "FROM IDEA TO WORKING TASK MANAGER"
+
+TOP PLANNING STRIP, clearly separate from the running application:
+Three small connected cards:
+"GOAL" / "Manage daily tasks"
+"DECOMPOSITION" / "Read, check, update, save, display"
+"PSEUDOCODE" / "Describe the steps"
+
+Below, the main example follows one successful addition of Read paper to a list that already contains Buy snacks. Use FIVE wide horizontal rows stacked vertically, linked by simple DOWNWARD arrows. Label arrows with the information being passed rather than suggesting that every conceptual label is a separate computation.
+
+ROW 1 — "INPUT + VARIABLES"
+The learner submits two large value cards:
+task_description = "Read paper"
+task_priority = "High"
+Include a short note "Names for values".
+The description is passed down to checking. The priority is retained for the new task.
+
+ROW 2 — "FUNCTIONS + CONDITIONS"
+Show a clearly bounded named helper box "validateTask" and a separate small "CALLER" robot.
+The caller supplies "Read paper" to the helper via one arrow; the helper returns "true" TO THE CALLER via a separate return arrow. The caller retains the original description card.
+The caller's condition is labelled "Valid description?"
+Its "true" route continues DOWN to the state update.
+A compact SIDE NOTE says "false: display error; list unchanged".
+The true/false answer controls the route. It never replaces the description or gets saved as a task. A function box groups instructions; do not show FUNCTIONS as a parcel passed onwards.
+
+ROW 3 — "UPDATE STATE"
+Two simple snapshot cards side by side:
+"BEFORE": one EMPTY checkbox with "Buy snacks", and "task_count = 1".
+"AFTER": EMPTY checkboxes with "Buy snacks" and "Read paper", and "task_count = 2".
+A small arrow between snapshots reads "ADD".
+The original Read paper description supplies the added task. Both tasks remain incomplete. Their priorities are Normal for Buy snacks and High for Read paper.
+A short note says "State: the current situation".
+The UPDATED TASK LIST continues downwards.
+
+ROW 4 — "PERSISTENCE"
+Show the updated list being copied into a storage drawer labelled "SAVE".
+Caption: "Store now. LOAD when reopening."
+Keep storage visibly separate from the current-state snapshot and from the output screen.
+The next row is reached after a successful save in this example. Label its incoming arrow "updated tasks".
+Do not suggest validation saved anything or that a visible list automatically persists.
+
+ROW 5 — "LOOP + OUTPUT"
+A clearly bounded FUNCTION area named exactly "displayTasks(tasks)" contains the instruction "FOR EACH task" and the note "Check each priority. Stop after the last."
+This shows the LOOP INSIDE THE FUNCTION, not as a separate parcel in the main data flow.
+A screen alongside or within this display area shows:
+"Saved!"
+two EMPTY task checkboxes: "Buy snacks" and "Read paper".
+A priority-warning triangle appears ONLY beside Read paper.
+Also show "task_count = 2".
+The function displays the supplied list; showing the tasks does not complete them.
+
+BOTTOM CONNECTIONS AND CHECKING STRIP:
+Two concise labelled cards:
+"DEPENDENCIES" / "Check before adding. Save before confirming success."
+"DATA FLOW" / "Pass the right information to each job."
+Final broad strip:
+"VERIFY" / "Does the result match the plan?"
+
+Accuracy and typography constraints:
+All five main rows flow downward in the specified order. The top planning strip and bottom checking strip are separate from that runtime sequence. Variables label values, state is a snapshot of those values, functions contain instructions, and a loop is nested inside the display function. Reuse those visual relationships instead of treating the concepts as interchangeable conveyor-belt stations.
+The only true/false decision shown asks whether the description is VALID, so true means proceed and false means reject.
+Exactly one task before addition and two after, both incomplete, no duplicates. Read paper is High priority, Buy snacks Normal.
+Render every supplied word and function/variable name correctly. Use fully formed letters, especially the lowercase a in save. Use a complete capital I when present. No tiny paragraphs, no brands, no watermarks, no extra code or captions. Prefer a spacious tall poster with fewer decorative props to a crowded landscape meme.
+

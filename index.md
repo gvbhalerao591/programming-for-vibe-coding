@@ -9,8 +9,14 @@ site: sandpaper::sandpaper_site
 
 Generative AI has made it possible for people with little or no
 programming experience to produce code, but it has not given them
-the conceptual knowledge needed to reason about, specify, evaluate,
-debug, modify, and safely reuse that code.
+the conceptual knowledge needed to 
+* reason about the generated code
+* specify its implementation 
+* evaluate its functionality and safety
+* debug arising issues or errors
+* modify and safely reuse that code
+
+To be done competently, this traditionally requires significant learning and practical experience.
 
 ### About This Course
 
@@ -21,7 +27,9 @@ AI coding assistants.
 Unlike traditional programming courses, it focuses on
 computational thinking, understanding generated code,
 debugging, and evaluating AI-generated solutions rather than
-memorizing programming syntax.
+memorising programming syntax. 
+
+This course will not focus on any particular AI platform or tool either. 
 
 ### Target Audience
 

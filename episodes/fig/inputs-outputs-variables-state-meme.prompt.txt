@@ -1,0 +1,45 @@
+Generation method: built-in image_gen tool.
+
+Use case: illustration-story.
+Asset type: a humorous illustrated teaching meme for a beginner programming course. The image must create a memorable, accurate mental picture connecting inputs, outputs, variables, and state.
+Create an original landscape classroom cartoon, in a style consistent with a friendly three-panel programming meme: off-white background, rounded black outlines, warm orange and yellow accents, expressive adult learner with brown hair in a bun, glasses, and an orange sweater, plus a friendly little computer robot. Big legible type and ample whitespace. The art and tiny everyday task should make the image amusing, not a dense technical diagram.
+
+Main heading, exact: "ALL THIS... JUST TO REMEMBER SNACKS."
+
+Use three clear left-to-right illustrated regions. The central region is wider to allow readable snapshots.
+
+LEFT REGION:
+Heading "INPUT"
+Subtitle "What goes in"
+The learner types a request at a laptop. A large speech bubble reads exactly: "Add 'Buy snacks'."
+A clear arrow carries that request into the central region.
+
+CENTRAL REGION:
+Heading "STATE"
+Subtitle "The app's current situation"
+Show the robot updating an illustrated dashboard. Within this region put two small but very legible snapshot cards side by side:
+Card heading "BEFORE ADD"
+Exactly these lines:
+tasks = []
+task_count = 0
+Card heading "AFTER ADD"
+Exactly these lines:
+tasks = ["Buy snacks"]
+task_count = 1
+An arrow connects BEFORE ADD to AFTER ADD.
+Under these cards put a prominent callout labelled "VARIABLES" with definition "Names for values".
+Pointer lines from that callout point specifically to the NAMES "tasks" and "task_count" in the AFTER ADD card, not to their contents. Visually distinguish variable names from their values using a consistent accent colour. The names stay the same while the values change.
+Do not represent variables as a separate processing stage. They name the values used to describe the state in the snapshot cards. Treat this as a simple example of state, not the whole possible state of any application.
+An outgoing arrow leads from the updated central state to the right region.
+
+RIGHT REGION:
+Heading "OUTPUT"
+Subtitle "What comes out"
+Show a large browser display containing "Task added!" and a task-list row with an unchecked checkbox and "Buy snacks".
+The learner sees the updated display and says "Peak productivity."
+
+At the bottom, a readable caption strip with exactly:
+"The input triggers an update. Named values describe the state. The app displays the result."
+
+Accuracy constraints: output is displayed information, NOT a physical packet of snacks. The state before has zero tasks; after has exactly one. No task is shown as completed. No database, disk icon, autosave claim, or suggestion that current state automatically survives restarting. Include all four labels INPUT, OUTPUT, VARIABLES, and STATE. Keep all labels, names, code-like values, and captions spelled exactly as supplied. Large clear text that can be read on a teaching slide, simple arrows with unmistakable direction, no logos, watermarks, extra text, or unrelated objects.
+

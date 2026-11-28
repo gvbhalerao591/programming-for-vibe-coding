@@ -1,0 +1,40 @@
+Generation method: built-in image_gen tool.
+
+Initial generation prompt:
+
+Use case: illustration-story.
+Asset type: a funny but accurate classroom illustration for Section 4, Conditions and Decision-Making, of a beginner programming course.
+Create an original landscape cartoon titled exactly "THE TASK CHECKPOINT". Match a friendly educational meme style: cream background, rounded bold black outlines, warm orange and yellow accents, expressive little robot workers, large crisp lettering, generous spacing. The central joke is a tiny robot bouncer taking task descriptions very seriously: its speech bubble says "No description, no admission."
+
+Show a clear decision and its TWO ALTERNATIVE branches. It is crucial that YES/TRUE rejects missing descriptions and NO/FALSE accepts meaningful descriptions. A single submitted description is checked at a time.
+
+COMPOSITION:
+The top half contains an incoming card labelled "task_description", a robot checkpoint with a large decision sign reading exactly "Empty or only spaces?", and a separate rejection route to the upper right.
+The lower half contains the accepted route as four illustrated workstations arranged in a single left-to-right sequence. Keep arrows simple, thick, and unambiguous; the routes never cross.
+
+REJECTION ROUTE:
+From the decision sign, an arrow labelled "YES / TRUE" leads directly to one separate workstation labelled "DISPLAY". Its screen reads "Please enter a task". A note beneath this rejection screen reads "List unchanged". This route does NOT pass through ADD, SET, or SAVE. A blank task card illustrates the rejected input.
+
+ACCEPTED ROUTE:
+From the SAME decision sign, a different arrow labelled "NO / FALSE" leads downward into the first workstation in the lower row. An accepted task card reads "Buy snacks".
+The lower row is exactly this ordered chain, connected by arrows:
+1. "ADD" — a robot places the "Buy snacks" task into a list.
+2. "SET COUNT" — a robot updates a counter showing "task_count = 1".
+3. "SAVE" — a robot files the updated task list in a storage drawer.
+4. "DISPLAY" — a browser screen reads "Task added!" and shows one unchecked checkbox with "Buy snacks".
+The task list starts empty for this example, so after adding it has exactly one incomplete task.
+The workstations are pictorial named jobs, making the idea of actions memorable and providing an analogy for later learning about reusable functions. Do not claim that every action must equal one function. Do not introduce code syntax or function names.
+
+Bottom caption, exact:
+"The condition chooses the route. The actions do the work."
+
+Accuracy and readability: spell all supplied text accurately, use genuinely large text, show only the specified labels and short messages, and keep the two uses of DISPLAY visually distinct. Displaying an error does not save or change tasks. Saving is an explicit separate action. No colour-only encoding: label BOTH branches with their words as specified. No checked/completed task, no irrelevant code, no logos or watermarks. Prioritise clear routing and legible text over decorative detail.
+
+Targeted revision prompt:
+
+Edit this classroom cartoon with ONE targeted correction only. Preserve all text, spelling, robot characters, colours, layout, workstations, and other arrows exactly as they are.
+
+Correct the orange branch arrow associated with "NO / FALSE". Currently its arrowhead falls above SET COUNT, which could imply skipping ADD. Replace ONLY that branch arrow with an unmistakable down-left or elbow-shaped arrow from below the checkpoint to immediately above the centre of the ADD workstation's sign in the LOWER LEFT. The arrowhead must end at ADD, not SET COUNT or the gap between them. Keep the "NO / FALSE" label legible and clearly associated with this branch. Keep the existing chain ADD -> SET COUNT -> SAVE -> DISPLAY unchanged.
+
+Required routing: Empty or only spaces? YES/TRUE -> error DISPLAY. NO/FALSE -> ADD first, then the existing lower-row chain. No additional arrows, no changed words, no changes to any other element.
+

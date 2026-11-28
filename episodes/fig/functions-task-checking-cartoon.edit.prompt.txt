@@ -1,0 +1,17 @@
+Edit method: built-in image_gen tool.
+Original image: exec-4b38ba07-5537-4506-a91b-6a4f47df29cc.png
+
+Make a precise text-only correction to the provided educational cartoon. Preserve its composition, dimensions, colours, illustrations, arrows, robot characters, all other lettering, and all other details.
+
+Correct ONLY these two text regions:
+1. On the lower-right CALL 2 answer card, rewrite the two-line label as exactly:
+"Invalid"
+"description"
+Make the capital I in Invalid complete and unmistakable, with clear top and bottom horizontal bars and a vertical stem. Preserve the black lettering, size, positioning, and the rest of the card. Ensure the word is spelled I-n-v-a-l-i-d.
+
+2. In the narrow bottom caption strip, rewrite the complete caption as exactly:
+"This checker returns an answer. It does not save tasks."
+The last three words must be "save tasks." Spell save s-a-v-e, with a clearly formed lowercase a rather than a c. The noun is plural "tasks". Render every letter cleanly with enough spacing to read it accurately.
+
+Do not change the larger caption above, the machine name validateTask(description), the ARGUMENTS and RETURN TO CALLER headings, either return value, or any other element. This is a local lettering repair, not a redesign. Keep the background opaque.
+

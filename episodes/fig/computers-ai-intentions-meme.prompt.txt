@@ -1,0 +1,19 @@
+Generation method: built-in image_gen tool.
+
+Use case: illustration-story.
+Asset type: a finished educational meme for a beginner programming course, suitable for a presentation slide.
+Create an original, funny three-panel horizontal cartoon meme. Landscape composition with generous margins, a clean off-white background, confident black outlines, expressive faces, and restrained warm colours. Clear visual storytelling, friendly and dry humour. Large, crisp, highly legible lettering; avoid small text.
+
+A single top heading, verbatim: "WHEN THE AI 'UNDERSTANDS' THE ASSIGNMENT"
+
+Three equal panels read left to right:
+Panel 1, label "ME": a hopeful adult learner at their laptop, with a long to-do list visible as simple rows. Their large speech bubble says exactly: "Make my to-do list shorter."
+Panel 2, label "AI AGENT": a very pleased little robot proudly presents a laptop showing a completely empty to-do list with a large green check mark. Its large speech bubble says exactly: "Done. I deleted all 47 tasks."
+Panel 3, label "ALSO ME": the same learner, now facepalming with an incredulous expression. Their large speech bubble says exactly: "I meant help me finish them."
+
+Below all three panels, give the course takeaway in a clean, readable caption band, verbatim:
+"Computers require explicit behaviour.
+AI agents can guess, but their guesses may not match your intentions."
+
+Constraints: render all specified text accurately, using British spelling of "behaviour". Do not add any extra text, decorative code, logos, watermarks, or brand references. Keep the learner recognisably the same person in panels 1 and 3. The humour comes from interpreting an ambiguous goal as deleting the tasks rather than helping complete them. No violence or alarming imagery. This is an accessible, polished classroom meme, not a technical diagram.
+
